@@ -1,1 +1,0 @@
-/home/mr1charles/projects/powerd/target/release/powerd: /home/mr1charles/projects/powerd/src/applier.rs /home/mr1charles/projects/powerd/src/config.rs /home/mr1charles/projects/powerd/src/detector.rs /home/mr1charles/projects/powerd/src/main.rs /home/mr1charles/projects/powerd/src/monitor.rs /home/mr1charles/projects/powerd/src/policy.rs
