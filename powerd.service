@@ -1,0 +1,14 @@
+[Unit]
+Description=Adaptive power/performance daemon
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/powerd
+Restart=on-failure
+RestartSec=2
+# Needs root to write to /sys/devices/system/cpu/*/cpufreq/*
+User=root
+
+[Install]
+WantedBy=multi-user.target

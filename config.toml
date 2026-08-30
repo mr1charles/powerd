@@ -1,0 +1,15 @@
+# powerd configuration
+# CPU load % above which the system is considered "busy" -> performance profile
+busy_threshold = 55.0
+
+# CPU load % below which the system is considered "idle" -> powersave profile
+idle_threshold = 15.0
+
+# How often (seconds) to re-check load and possibly switch profiles
+poll_interval_secs = 3
+
+# When plugged into AC, favor performance instead of following load strictly
+performance_on_ac = true
+
+# Battery percentage at which powerd forces powersave regardless of load
+low_battery_cutoff = 15.0
